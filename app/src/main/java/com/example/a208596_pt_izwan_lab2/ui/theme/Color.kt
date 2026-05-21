@@ -2,10 +2,17 @@ package com.example.a208596_pt_izwan_lab2.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// 🔵 PRIMARY COLORS
+val PrimaryColor = Color(0xFF192CD2)      // Strong blue
+val SecondaryColor = Color(0xFF6489F6)    // Light blue
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// ⚪ BACKGROUND & SURFACE
+val BackgroundColor = Color(0xFFD2D2E8)   // Soft light background
+val CardColor = Color(0xFFE5E4E4)         // White card
+
+// 🔤 TEXT COLORS
+val TextPrimary = Color(0xFF212121)       // Dark text
+val TextSecondary = Color(0xFF757575)     // Grey text
+
+// 🔘 ICON / BUTTON COLORS
+val IconColor = Color(0xFF0D37A1)         // Deep blue
